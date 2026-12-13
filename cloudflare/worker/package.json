@@ -1,0 +1,8 @@
+{
+  "name": "alhamd-print-cloudflare-worker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev", "migrate": "wrangler d1 migrations apply alhamd_print_orders --remote" },
+  "devDependencies": { "@cloudflare/workers-types": "^4.20241230.0", "typescript": "^5.6.3", "wrangler": "^3.99.0" }
+}

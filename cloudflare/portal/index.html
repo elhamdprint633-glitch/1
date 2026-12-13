@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#123d3a" />
+  <title>الحمد برنت | اطلب مطبوعاتك</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="portal-header"><div class="container header-inner"><a class="brand" href="./"><span class="brand-mark">ح</span><span><strong id="business-name">الحمد برنت</strong><small>حلول الطباعة المتكاملة</small></span></a><nav><a href="#products">المنتجات</a><a href="#how">كيف نعمل؟</a><a href="#contact">تواصل معنا</a></nav><a class="whatsapp" id="whatsapp-link" href="#contact">واتساب <span>↗</span></a></div></header>
+  <main>
+    <section class="hero"><div class="container hero-inner"><div><span class="eyebrow">من الفكرة إلى الطباعة</span><h1>مطبوعات تترك<br /><em>انطباعًا مختلفًا.</em></h1><p>اطلب كروتك، بنرك، شنطك ومطبوعاتك التجارية بسهولة. أرسل التفاصيل وسنتواصل معك لاعتماد السعر والتصميم قبل التنفيذ.</p><a class="button primary" href="#products">استعرض المنتجات <span>←</span></a></div><div class="hero-note"><span>✦</span><strong>طلبك محفوظ</strong><p>يمكنك متابعة حالة الطلب والموافقة على السعر من رابط التتبع الخاص بك.</p></div></div></section>
+    <section class="container" id="products"><div class="section-heading"><div><span class="eyebrow">كتالوج المطبعة</span><h2>ماذا تريد أن تطبع؟</h2></div><button class="cart-button" id="cart-open">السلة <b id="cart-count">0</b></button></div><div id="catalog-status" class="notice">جارٍ تحميل الكتالوج المنشور…</div><div id="catalog" class="product-grid"></div></section>
+    <section class="steps container" id="how"><div class="section-heading"><div><span class="eyebrow">خطوات واضحة</span><h2>من الطلب إلى التسليم</h2></div></div><div class="steps-grid"><article><b>01</b><h3>أرسل طلبك</h3><p>اختر المنتج والكمية والمواصفات المناسبة.</p></article><article><b>02</b><h3>اعتمد السعر والتصميم</h3><p>نراجع الطلب ونرسل السعر، ولا نبدأ قبل موافقتك.</p></article><article><b>03</b><h3>ننفذ ونسلم</h3><p>تابع المرحلة من رابط التتبع حتى يصبح طلبك جاهزًا.</p></article></div></section>
+    <section class="contact container" id="contact"><div><span class="eyebrow">نحن هنا للمساعدة</span><h2>لديك مواصفات خاصة؟</h2><p>تواصل معنا مباشرة وسنساعدك في اختيار الخامة والمقاس والتشطيب.</p></div><a class="button primary" id="contact-whatsapp" href="#">تحدث مع المطبعة ↗</a></section>
+  </main>
+  <footer><div class="container">© <span id="year"></span> <span id="footer-name">الحمد برنت</span> · الطلب لا يصبح فاتورة نهائية قبل اعتماد السعر.</div></footer>
+  <dialog id="cart-dialog"><div class="dialog-head"><h2>سلة الطلب</h2><button id="cart-close" aria-label="إغلاق">×</button></div><div id="cart-items"></div><form id="order-form"><h3>بيانات التواصل</h3><label>الاسم الكامل<input name="customerName" required maxlength="120" placeholder="اسمك أو اسم النشاط" /></label><label>رقم الهاتف<input name="phone" required inputmode="tel" placeholder="01xxxxxxxxx" /></label><label>عنوان التوصيل<textarea name="address" rows="2"></textarea></label><label>ملاحظات ومواصفات<textarea name="notes" rows="3" placeholder="المقاس، الألوان، موعد التسليم…"></textarea></label><button class="button primary full" type="submit">تأكيد وإرسال الطلب</button><p class="form-note">سيتم إنشاء رقم طلب ورابط تتبع. إرسال التصميم يتم لاحقًا عبر واتساب أو الوسيلة المتفق عليها.</p></form><div id="order-result" hidden></div></dialog>
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+name = "alhamd-print-orders"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+[vars]
+API_VERSION = "1"
+# Set ALLOWED_ORIGIN to your portal origin in production.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "alhamd_print_orders"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Never commit secrets. Run:
+# wrangler secret put DESKTOP_KEY
+# wrangler secret put PHONE_KEY

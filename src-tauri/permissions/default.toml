@@ -1,0 +1,4 @@
+# Project-specific permission boundary. No shell, arbitrary file read, or remote command permission is granted.
+# Database and backup operations are exposed only through audited Rust commands.
+[default]
+description = "الحمد برنت — أوامر قاعدة البيانات والملفات المعتمدة"
